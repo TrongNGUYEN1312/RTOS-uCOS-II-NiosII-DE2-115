@@ -26,7 +26,7 @@ L'objectif de ce travail pratique est de prendre en main une architecture matér
 
 ## Structure du dépôt
 
-
+```text
 RTOS-uCOS-II-NIOS-II-DE2-115/
 ├── README.md
 ├── .gitignore
@@ -46,6 +46,7 @@ RTOS-uCOS-II-NIOS-II-DE2-115/
 └── docs/
     ├── compte_rendu.pdf             # À retirer si non inclus
     └── screenshots/                 # Captures console, LCD et LEDs
+```
 
 
 > Les sous-dossiers de `src/` correspondent à des exercices indépendants contenant chacun leur propre fonction `main()`. Un seul exercice doit être compilé à la fois dans un projet applicatif Eclipse.
