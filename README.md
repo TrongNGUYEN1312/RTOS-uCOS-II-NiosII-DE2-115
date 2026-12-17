@@ -44,8 +44,7 @@ RTOS-uCOS-II-NIOS-II-DE2-115/
 │   ├── settings.bsp                 # Configuration du BSP et des services µC/OS-II activés
 │   └── system.h                     # Définitions matérielles et adresses de base (LEDG_BASE, LCD_BASE...)
 └── docs/
-    ├── compte_rendu.pdf             # À retirer si non inclus
-    └── screenshots/                 # Captures console, LCD et LEDs
+    └── screenshots_gifs                 # Captures console, LCD et LEDs
 ```
 
 
