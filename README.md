@@ -83,6 +83,7 @@ RTOS-uCOS-II-NIOS-II-DE2-115/
 Les preuves d'exécution sur la carte **DE2-115** (captures d'écran de la console Nios II, de l'écran LCD et des LEDs `LEDG`, ainsi que les vidéos/GIF de démonstration) sont regroupées dans le dossier [`docs/`](docs/) 
 
 **Captures d'écran (Parties 1, 2 et 3)** 
+
 **Vidéos / GIF de démonstration** 
 
 ## Reproduire le projet sur carte DE2-115
