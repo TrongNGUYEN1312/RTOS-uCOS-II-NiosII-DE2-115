@@ -26,8 +26,8 @@ L'objectif de ce travail pratique est de prendre en main une architecture matér
 
 ## Structure du dépôt
 
-```text
-RTOS-uCOS-II-NIOS-II-DE-115/
+
+RTOS-uCOS-II-NIOS-II-DE2-115/
 ├── README.md
 ├── .gitignore
 ├── src/
@@ -40,11 +40,13 @@ RTOS-uCOS-II-NIOS-II-DE-115/
 │   │   └── LCD.h
 │   └── part3_counter_led/
 │       └── compteur.c               # Compteur temps réel et affichage sur LEDG / console
-├── config/                          # Fichiers de référence BSP (optionnel : settings.bsp, system.h)
+├── config/
+│   ├── settings.bsp                 # Configuration du BSP et des services µC/OS-II activés
+│   └── system.h                     # Définitions matérielles et adresses de base (LEDG_BASE, LCD_BASE...)
 └── docs/
-    ├── compte_rendu.pdf             
-    └── screenshots_videos/                 # Captures console, LCD et LEDs
-```
+    ├── compte_rendu.pdf             # À retirer si non inclus
+    └── screenshots/                 # Captures console, LCD et LEDs
+
 
 > Les sous-dossiers de `src/` correspondent à des exercices indépendants contenant chacun leur propre fonction `main()`. Un seul exercice doit être compilé à la fois dans un projet applicatif Eclipse.
 
